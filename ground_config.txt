@@ -1,0 +1,14 @@
+# 地面端配置文件
+
+# 通信配置: local_address:port,remote_address:port
+communication=127.0.0.1:9999,127.0.0.1:8888
+
+# 模块列表（按处理顺序）
+modules=DataProcessor,Display
+
+# DataProcessor模块配置（格式：key=value,key2=value2）
+DataProcessor_config=noise_reduction=true,enhancement=true,processing_level=2
+
+# Display模块配置
+Display_config=visualization=true,display_interval=10
+
